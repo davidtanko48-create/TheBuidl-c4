@@ -1,0 +1,41 @@
+body{
+    background-image: url(C:\Users\USER\Desktop\work\projects);
+}
+div{
+    background-image: url(C:\Users\USER\Desktop\work\projects);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid whitesmoke;
+    border-radius: 6px;
+    height: 480px;
+    width: 330px;
+    margin-left: 600px;
+    margin-top: 70px;
+    padding-left: 19px;
+}
+h1{
+    color: white;
+}
+.greeting{
+    color: white;
+}
+.tick{
+    background-color: green;
+}
+.signup{
+    color: white;
+}
+.btn{
+    width: 290px;
+    height: 30px;
+    border-radius: 6px;
+    border: none;
+    align-items: center;
+}
+.input1{
+     width: 290px;
+    height: 20px;
+    border: 1px solid white;
+    border-radius: 6px;
+}
