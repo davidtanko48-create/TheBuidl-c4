@@ -1,0 +1,161 @@
+body{
+    background-image: url(9b1934a5a200e37387e44d3fa916bef8.jpg);
+    list-style: none;
+}
+
+main{
+    gap: 20px;
+    padding-left: 9%;
+margin-left: 9%;
+max-width: fit-content;
+}
+
+.one{
+margin-bottom: 9px;
+width: 85%;
+height: 600px;
+background-color: white;
+box-shadow: 0 40px 40px rgb(0, 0, 0);
+display: flex;
+color: rgb(5, 5, 5);
+text-align: center;
+}
+.one_1{
+    background-color: white ;
+    width: 900px;
+    padding-left: 0;
+    margin-left: 0;
+}
+.in{
+    background-color: #f5b327;
+    width: fit-content;
+    align-self: center;
+    margin-left: 100px;
+    font-size: x-large;
+}
+.in2{
+    background-color: #f5b327;
+    color: white;
+    max-width: fit-content;
+    border: 1px solid #f5b327;
+    border-radius: 15px;
+    margin-left: 200px;
+}
+.in3{color:black}
+.one_2{
+    background-color: rgb(150, 147, 147);
+    width: 900px;
+    padding-right: 0;
+}
+.me{
+    width: 680px;
+    height: 600px;
+    margin-top: 0;
+}
+.two{
+margin-bottom: 9px;
+    width: 85%;
+height: 600px;
+background-color: white;
+box-shadow: 0 40px 40px rgb(0, 0, 0);
+display: flex;
+gap: 52px;
+}
+.me2{
+    padding-left: 3px;
+    padding-top: 0;
+    margin-left: 0;
+    max-width: 200px;
+    background-color:rgb(150, 147, 147) ;
+}
+aside{
+    background-color: #f5b327;
+    line-height: 40px;
+   
+}
+.am{
+    color: white;
+    list-style: none;
+}
+ul{
+    list-style: none;
+}
+h3{
+    font-size: 100px;
+    padding-top: 0;
+    margin-top: 0%;
+}
+.sec_1{
+    margin-top: 29px;
+    border: 1px solid;
+    height: 120px;
+    max-width: 100%;
+    text-align: center;
+}
+.wd{
+    margin-top: 0;
+    padding-top: 0;
+}
+.wrapper{
+    display: flex;
+    gap: 12px;
+}
+h5{
+    font-size: 30px;
+    padding-top: 0;
+    margin-top: 0%;
+    font-weight:lighter;
+    padding-left: 20px;
+}
+.in5{
+     padding-left: 25px;
+     margin-left: 20px;
+}
+.content{
+    width: 60%;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2,100px);
+    grid-template-areas: 
+    "item1  item2"
+    "item3  item4";
+    background-color: black;
+    max-width: 300px;
+    border-style: dotted;
+    border-color: #f5b327;
+}
+.gold1{
+    color: white;
+    text-align: center;
+}
+
+.gold{
+    color: #f5b327;
+    text-align: center;
+}
+.three{
+margin-bottom: 9px;
+    width: 85%;
+height: 600px;
+background-color: white;
+box-shadow: 0 40px 40px rgb(0, 0, 0);
+}
+.four{
+margin-bottom: 9px;
+    width: 85%;
+height: 600px;
+background-color: white;
+box-shadow: 0 40px 40px rgb(0, 0, 0);
+display: flex;
+gap: 52px;
+}
+.five{
+margin-top: 9px;
+    width: 85%;
+height: 600px;
+background-color: white;
+box-shadow: 0 40px 40px rgb(0, 0, 0);
+}
+
